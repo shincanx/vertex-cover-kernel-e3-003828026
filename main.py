@@ -258,7 +258,7 @@ def run(data):
 
 def main():
     try:
-        names = os.listdir("/input")
+        names = [x for x in os.listdir("/input") if x.endswith(".in")]
     except OSError:
         names = []
     if names:
